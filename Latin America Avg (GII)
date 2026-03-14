@@ -1,0 +1,17 @@
+
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+plt.figure(figsize=(10,4))
+
+years = np.arange(2013, 2026)
+# Promedios simulados
+latam_innovation = np.linspace(28, 34, len(years))
+mexico_innovation = np.linspace(30, 36, len(years))
+
+plt.plot(years, latam_innovation, label="Latin America Avg (GII)")
+plt.plot(years, mexico_innovation, label="Mexico (GII)")
+plt.title("Brecha de Innovación: México vs. Promedio Latinoamérica (2013-2025)")
+plt.xlabel("Year"), plt.ylabel("GII Index")
+plt.legend(), plt.show()
